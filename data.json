@@ -1,0 +1,141 @@
+{
+ "task": "FlapJax Series 3 Q109 \u2014 on-chain audit of treasury FLAPJAX transfers, 2026-11-27 COT",
+ "taskmarket": {
+  "base_task_id": "0x6bb07c34c9770dfc9a4c4a13f728aff2dd90208c46655405763021827e9e45d4",
+  "reference": "TSK-GB2TQ8M1"
+ },
+ "treasury": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f",
+ "token": "0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df",
+ "window": {
+  "start_cot": "2026-11-27 00:00:00",
+  "end_cot": "2026-11-27 23:59:59",
+  "start_utc": "2026-11-27 05:00:00",
+  "end_utc": "2026-11-28 04:59:59",
+  "start_unix": 1795755600,
+  "end_unix": 1795841999
+ },
+ "firstBlock": 135978845,
+ "lastBlock": 136170770,
+ "block_count": 191926,
+ "coverage": {
+  "covered": [
+   "2026-11-27 (fresh full-range log scan, blocks 135978845-136170770, 384 chunks, 0 failed)"
+  ],
+  "missing": [],
+  "status": "COMPLETE \u2014 full day covered"
+ },
+ "transfers": [
+  {
+   "tx": "0xb95a48cb457c3021f8806c62d6dd6196fef8b45941cb8dfb7996e3579e08234e",
+   "block": 136013142,
+   "timestamp_utc": 1795771038,
+   "time_utc": "2026-11-27 09:17:18",
+   "time_cot": "2026-11-27 04:17:18",
+   "to": "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0",
+   "block": 136053835,
+   "timestamp_utc": 1795789357,
+   "time_utc": "2026-11-27 14:22:37",
+   "time_cot": "2026-11-27 09:22:37",
+   "to": "0x8798a99798ac6ae417f8113bc7746b6fc560a873",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0x87cbebacf5d05469da6e7233f3c82c6e6d3a6f25d12274911973a6f5011c8813",
+   "block": 136053895,
+   "timestamp_utc": 1795789384,
+   "time_utc": "2026-11-27 14:23:04",
+   "time_cot": "2026-11-27 09:23:04",
+   "to": "0x8798a99798ac6ae417f8113bc7746b6fc560a873",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003",
+   "block": 136085974,
+   "timestamp_utc": 1795803826,
+   "time_utc": "2026-11-27 18:23:46",
+   "time_cot": "2026-11-27 13:23:46",
+   "to": "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0xdd78363159fa22b2e014f03fb370e9e0c2b60695ad78145bc26f82c6b66d1871",
+   "block": 136086033,
+   "timestamp_utc": 1795803853,
+   "time_utc": "2026-11-27 18:24:13",
+   "time_cot": "2026-11-27 13:24:13",
+   "to": "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  }
+ ],
+ "recipients": {
+  "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 136635040, 2026-11-30). Never funded with BNB.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x8798a99798ac6ae417f8113bc7746b6fc560a873": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 136635040, 2026-11-30). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 136635040, 2026-11-30). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  }
+ },
+ "groups": {
+  "never_received_bnb": [
+   "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d",
+   "0x8798a99798ac6ae417f8113bc7746b6fc560a873",
+   "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174"
+  ]
+ },
+ "totals": {
+  "transfer_count": 5,
+  "distinct_recipients": 3,
+  "total_flapjax_raw": "320000000000000000000000",
+  "total_flapjax": 320000,
+  "note": "Totals cover the full Q109 day (2026-11-27 COT), blocks 135978845-136170770."
+ },
+ "totals_by_day": {
+  "2026-11-27": {
+   "transfers": 5,
+   "flapjax": 320000,
+   "distinct_recipients": 3
+  }
+ },
+ "uncoveredTx": "0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0",
+ "uncoveredTx_note": "Chosen 0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0: 100,000 FLAPJAX (joint-largest single transfer in the Nov 27 slice; 2 transfer(s) tie at this amount), 2026-11-27 09:22:37 COT, block 136053835, treasury -> 0x8798a99798ac6ae417f8113bc7746b6fc560a873. Recipient never received any BNB (EOA, nonce 0, balance 0 at latest) \u2014 no funder to trace; chosen because it is the largest transfer in the day. Other transfer(s) tied at the same amount: 0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003 -> 0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174 (2026-11-27 13:23:46 COT). Receipt of the chosen tx verified (status 1, from treasury, to token contract, amount matches). COLLISION RISK: 2 submissions already exist for Q109 (as of 30 Nov) whose uncovered_tx values are not visible to this auditor; if one of them used this same tx, this submission would collide. The choice is defensible on the chain evidence alone; the collision cannot be ruled out without seeing the earlier submissions.",
+ "methodology": "Block range by binary search on eth_getBlockByNumber timestamps against public BSC RPCs (neighbors verified: 135978844 = 2026-11-27 04:59:59 UTC, 135978845 = 05:00:00 UTC, 136170770 = 2026-11-28 04:59:59 UTC, 136170771 = 05:00:00 UTC). Transfers: eth_getLogs over the full 191,926-block range in 500-block chunks (384 chunks) via rpc-bsc.48.club, 4 parallel workers; all chunks completed, 0 failed. Every transfer was verified by eth_getTransactionReceipt (Blast archive RPC): status 1, from = treasury, to = token contract, receipt block = log block, receipt Transfer log matches recipient + raw amount. Amounts are exact integer raw values (18 decimals); totals computed from integers, not floats. First funders: historical eth_getBalance via the Blast public RPC (archive-capable) + binary search for the first nonzero-balance block; funding tx identified from that block's full transaction list; pre-funding spot checks at -1M/-5M/-20M blocks all 0; intermediate-balance gap checks. Records for recipients already analysed in the verified Q106/Q107/Q108 audits were carried over and their never-funded status re-checked at the fresh latest block. Never-funded proof: eth_getCode=0x (EOA) + nonce 0 + balance 0 at latest.",
+ "limitations": [
+  "First-funder search assumes a wallet's BNB balance does not return to exactly 0 and get re-funded before the found block; gap checks at intermediate blocks were run for funded recipients (see funders.json evidence).",
+  "BscScan links in audit.md could not be click-verified from this VM (403); they use the standard https://bscscan.com/tx/<hash> format. All transfers were instead verified by transaction receipts from the Blast archive RPC.",
+  "Two Q109 submissions already exist (as of 30 Nov) and their uncovered_tx values are not visible; a collision with the chosen uncoveredTx cannot be ruled out (see uncoveredTx_note)."
+ ],
+ "checked_at": "2026-11-30 (WIB), latest block observed during checks: see bounds.json / funders.json"
+}
